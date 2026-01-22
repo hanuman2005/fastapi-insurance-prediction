@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+.env
+venv/
+ENV/
+*.sqlite3
+*.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# FastAPI
+*.log
+
+# Misc
+*.bak
+*.swp
+*.tmp
+
+# Model files
+*.h5
+*.pkl
+*.joblib
+
+# Test output
+htmlcov/
+coverage.xml
